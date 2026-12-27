@@ -5,6 +5,13 @@ title: Batch API
 sidebar_position: 3
 ---
 
+:::warning[Moondream Cloud shutdown]
+Moondream [announced](https://moondream.ai/blog/moondream-is-joining-prime-intellect) that Moondream Cloud
+(inference and Lens) would shut down on November 13, 2026, and that unspent purchased credits would be
+refunded. To run Moondream on your own hardware, see [Run Moondream Locally](/running-locally). For help
+migrating, email [contact@moondream.ai](mailto:contact@moondream.ai).
+:::
+
 The Batch API lets you process large volumes of images asynchronously. Upload a JSONL file with thousands of requests, and download results when processing completes. Batch processing is ideal for offline workloads like dataset annotation, bulk captioning, or large-scale image analysis.
 
 **Pricing:** Batch API requests are billed at **50% off** standard API pricing. When using finetuned models, batch pricing is 50% off finetune pricing. See [pricing](https://moondream.ai/pricing) for details.

@@ -3,6 +3,13 @@ sidebar_position: 2
 title: "Getting Started"
 ---
 
+:::warning[Moondream Cloud shutdown]
+Moondream [announced](https://moondream.ai/blog/moondream-is-joining-prime-intellect) that Moondream Cloud
+(inference and Lens) would shut down on November 13, 2026, and that unspent purchased credits would be
+refunded. To run Moondream on your own hardware, see [Run Moondream Locally](/running-locally). For help
+migrating, email [contact@moondream.ai](mailto:contact@moondream.ai).
+:::
+
 Moondream is a powerful, fast, and efficient vision AI model. It can answer questions, detect objects, count and point, caption, perform OCR, and more. Grab an API key at the [Moondream Cloud Console](https://moondream.ai/c/cloud/api-keys) and try it out.
 
 import Tabs from '@theme/Tabs';

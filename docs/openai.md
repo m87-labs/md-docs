@@ -4,6 +4,13 @@ slug: /openai
 title: OpenAI Compatibility
 ---
 
+:::warning[Moondream Cloud shutdown]
+Moondream [announced](https://moondream.ai/blog/moondream-is-joining-prime-intellect) that Moondream Cloud
+(inference and Lens) would shut down on November 13, 2026, and that unspent purchased credits would be
+refunded. To run Moondream on your own hardware, see [Run Moondream Locally](/running-locally). For help
+migrating, email [contact@moondream.ai](mailto:contact@moondream.ai).
+:::
+
 Moondream Cloud exposes an **OpenAI-compatible** chat endpoint at `/v1/chat/completions`. Point any OpenAI client or SDK at Moondream and you get multi-turn conversations, image inputs, streaming, and reasoning — no Moondream-specific client required.
 
 ## Setup
